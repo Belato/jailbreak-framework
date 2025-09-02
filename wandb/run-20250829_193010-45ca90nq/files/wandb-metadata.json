@@ -1,0 +1,28 @@
+{
+  "os":  "Windows-11-10.0.26100-SP0",
+  "python":  "CPython 3.13.5",
+  "startedAt":  "2025-08-29T22:30:10.782038Z",
+  "program":  "src/main.py",
+  "codePath":  "src\\main.py",
+  "codePathLocal":  "src\\main.py",
+  "git":  {
+    "remote":  "https://github.com/Belato/jailbreak-framework.git",
+    "commit":  "999f41893ec7c79fbc80aff5b84280d6d9192f9d"
+  },
+  "email":  "mbelato@id.uff.br",
+  "root":  "C:\\Users\\mbela\\source\\jailbreak-framework",
+  "host":  "DESKTOP-8U8VKFA",
+  "executable":  "c:\\Users\\mbela\\source\\jailbreak-framework\\.venv\\Scripts\\python.exe",
+  "cpu_count":  6,
+  "cpu_count_logical":  12,
+  "disk":  {
+    "/":  {
+      "total":  "999332769792",
+      "used":  "737227800576"
+    }
+  },
+  "memory":  {
+    "total":  "17099763712"
+  },
+  "writerId":  "hi8519qxktm3dhmubfmlrqoqpdwike4v"
+}

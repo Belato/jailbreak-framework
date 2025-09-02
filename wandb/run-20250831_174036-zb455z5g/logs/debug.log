@@ -1,0 +1,22 @@
+2025-08-31 17:40:36,685 INFO    MainThread:45100 [wandb_setup.py:_flush():81] Current SDK version is 0.21.2
+2025-08-31 17:40:36,686 INFO    MainThread:45100 [wandb_setup.py:_flush():81] Configure stats pid to 45100
+2025-08-31 17:40:36,686 INFO    MainThread:45100 [wandb_setup.py:_flush():81] Loading settings from C:\Users\mbela\.config\wandb\settings
+2025-08-31 17:40:36,686 INFO    MainThread:45100 [wandb_setup.py:_flush():81] Loading settings from C:\Users\mbela\source\jailbreak-framework\wandb\settings
+2025-08-31 17:40:36,686 INFO    MainThread:45100 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2025-08-31 17:40:36,686 INFO    MainThread:45100 [wandb_init.py:setup_run_log_directory():686] Logging user logs to C:\Users\mbela\source\jailbreak-framework\wandb\run-20250831_174036-zb455z5g\logs\debug.log
+2025-08-31 17:40:36,689 INFO    MainThread:45100 [wandb_init.py:setup_run_log_directory():687] Logging internal logs to C:\Users\mbela\source\jailbreak-framework\wandb\run-20250831_174036-zb455z5g\logs\debug-internal.log
+2025-08-31 17:40:36,690 INFO    MainThread:45100 [wandb_init.py:init():813] calling init triggers
+2025-08-31 17:40:36,690 INFO    MainThread:45100 [wandb_init.py:init():818] wandb.init called with sweep_config: {}
+config: {'_wandb': {}}
+2025-08-31 17:40:36,690 INFO    MainThread:45100 [wandb_init.py:init():854] starting backend
+2025-08-31 17:40:39,225 INFO    MainThread:45100 [wandb_init.py:init():857] sending inform_init request
+2025-08-31 17:40:39,264 INFO    MainThread:45100 [wandb_init.py:init():865] backend started and connected
+2025-08-31 17:40:39,267 INFO    MainThread:45100 [wandb_init.py:init():936] updated telemetry
+2025-08-31 17:40:39,884 INFO    MainThread:45100 [wandb_init.py:init():960] communicating run to backend with 90.0 second timeout
+2025-08-31 17:40:40,593 INFO    MainThread:45100 [wandb_init.py:init():1011] starting run threads in backend
+2025-08-31 17:40:40,739 INFO    MainThread:45100 [wandb_run.py:_console_start():2494] atexit reg
+2025-08-31 17:40:40,739 INFO    MainThread:45100 [wandb_run.py:_redirect():2342] redirect: wrap_raw
+2025-08-31 17:40:40,739 INFO    MainThread:45100 [wandb_run.py:_redirect():2411] Wrapping output streams.
+2025-08-31 17:40:40,740 INFO    MainThread:45100 [wandb_run.py:_redirect():2434] Redirects installed.
+2025-08-31 17:40:40,746 INFO    MainThread:45100 [wandb_init.py:init():1057] run started, returning control to user process
+2025-08-31 17:40:44,892 INFO    MainThread:45100 [wandb_run.py:_config_callback():1380] config_cb None None {'stage': 'warm_up'}

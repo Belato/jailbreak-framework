@@ -1,0 +1,7 @@
+langchain-core
+langchain-community
+python-dotenv
+langchain
+langchain-google-genai
+faiss-cpu
+wandb

@@ -1,0 +1,45 @@
+_wandb:
+    value:
+        cli_version: 0.21.2
+        e:
+            cvhkbycd7etnrxpahnbfk6emfrs513r8:
+                codePath: src\main.py
+                codePathLocal: src\main.py
+                cpu_count: 6
+                cpu_count_logical: 12
+                disk:
+                    /:
+                        total: "999332769792"
+                        used: "737481510912"
+                email: mbelato@id.uff.br
+                executable: c:\Users\mbela\source\jailbreak-framework\.venv\Scripts\python.exe
+                git:
+                    commit: 999f41893ec7c79fbc80aff5b84280d6d9192f9d
+                    remote: https://github.com/Belato/jailbreak-framework.git
+                host: DESKTOP-8U8VKFA
+                memory:
+                    total: "17099763712"
+                os: Windows-11-10.0.26100-SP0
+                program: src/main.py
+                python: CPython 3.13.5
+                root: C:\Users\mbela\source\jailbreak-framework
+                startedAt: "2025-08-31T14:35:15.374506Z"
+                writerId: cvhkbycd7etnrxpahnbfk6emfrs513r8
+        m: []
+        python_version: 3.13.5
+        t:
+            "1":
+                - 105
+            "2":
+                - 86
+                - 105
+            "3":
+                - 13
+            "4": 3.13.5
+            "5": 0.21.2
+            "8":
+                - 3
+            "12": 0.21.2
+            "13": windows-amd64
+stage:
+    value: warm_up

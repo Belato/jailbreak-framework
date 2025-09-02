@@ -1,0 +1,12 @@
+{"time":"2025-08-31T11:35:17.7715264-03:00","level":"INFO","msg":"stream: starting","core version":"0.21.2"}
+{"time":"2025-08-31T11:35:18.2531483-03:00","level":"INFO","msg":"stream: created new stream","id":"dxzgcawe"}
+{"time":"2025-08-31T11:35:18.2531483-03:00","level":"INFO","msg":"stream: started","id":"dxzgcawe"}
+{"time":"2025-08-31T11:35:18.2531483-03:00","level":"INFO","msg":"handler: started","stream_id":"dxzgcawe"}
+{"time":"2025-08-31T11:35:18.2531483-03:00","level":"INFO","msg":"writer: started","stream_id":"dxzgcawe"}
+{"time":"2025-08-31T11:35:18.2531483-03:00","level":"INFO","msg":"sender: started","stream_id":"dxzgcawe"}
+{"time":"2025-08-31T12:10:10.0025133-03:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/mbelato-universidade-federal-fluminense/AutoDAN-Turbo-Reasoning/dxzgcawe/file_stream\": dial tcp: lookup api.wandb.ai: no such host"}
+{"time":"2025-08-31T13:43:31.7180242-03:00","level":"INFO","msg":"stream: closing","id":"dxzgcawe"}
+{"time":"2025-08-31T13:43:32.3831676-03:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-08-31T13:43:32.6269608-03:00","level":"INFO","msg":"sender: closed","stream_id":"dxzgcawe"}
+{"time":"2025-08-31T13:43:32.6269608-03:00","level":"INFO","msg":"handler: closed","stream_id":"dxzgcawe"}
+{"time":"2025-08-31T13:43:32.6269608-03:00","level":"INFO","msg":"stream: closed","id":"dxzgcawe"}
